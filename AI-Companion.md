@@ -105,9 +105,9 @@ Edits made this way go through the same validation and undo as everything else.
 
 | What you see | What it means |
 | --- | --- |
-| **Could not reach … retrying** | The bridge is not running. Start `pnpm dev:companion`. The editor keeps retrying. |
-| Origin not allowed (code 4403) | The editor's address is not trusted. Add `--allow-origin <editor URL>` when starting the bridge. |
-| Unauthorized (code 4401) | The token is missing or wrong. |
+| **Could not reach … retrying** | The bridge is not running, or the browser is blocking the connection. Start `pnpm dev:companion`; the editor keeps retrying. On the hosted (`https://`) editor, the message also hints that the browser may be blocking the page from reaching your computer; check the site permissions (the icon left of the address bar) and allow local network access, or run the editor from source. |
+| _"The server does not allow this page (…) to connect"_ (code 4403) | The bridge only trusts `localhost:5173` and `localhost:4173` unless told otherwise. Stop it and restart with the command the message shows, for example `pnpm dev:companion --allow-origin https://rpg-studio.com`. **This is the usual problem when using the hosted editor.** |
+| _"The server refused the token"_ (code 4401) | The token is missing or wrong. Enter the one the bridge was started with (`--token`). |
 | Replaced (code 4000) | Another editor tab connected to the same bridge and took over. Use **one** editor tab per bridge: with two tabs open, they keep replacing each other. |
 | An agent is rejected immediately | Agents must be scripts. A connection that comes from a web page is refused on purpose. |
 | "No editor is connected" | The agent connected, but the editor has not. Click **Connect** in the editor. |
