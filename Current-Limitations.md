@@ -4,8 +4,7 @@ RPG Studio is young. This page lists what is **not built yet** or works differen
 
 ## Saving and safety
 
-- **No autosave and no "unsaved changes" warning** when you close or reload the tab. See [Projects and Saving](Projects-and-Saving).
-- **New project** and **Import project** replace the open project without asking.
+- **No autosave.** The editor warns before you leave the page or replace a project with unsaved changes, but it keeps no draft: unsaved work cannot be recovered after a crash or a confirmed discard. See [Projects and Saving](Projects-and-Saving#unsaved-changes).
 - Saving to a folder needs a Chromium-based desktop browser. Everywhere else, use zip download and import.
 
 ## Maps

@@ -3,7 +3,7 @@
 ## Saving and projects
 
 ### I closed the tab and lost my work
-The editor keeps the project in memory and does **not** autosave or warn when you leave. Save with **Ctrl+S** (Chromium browsers) or **File ▸ Download project (.zip)** often. If the page is still open in another tab or window, the work may still be there; if not, it is gone. See [Projects and Saving](Projects-and-Saving).
+The editor keeps the project in memory and does **not** autosave. The browser asks "Leave site?" when you close or reload with unsaved changes (a **•** next to the project name shows you have some), but if you chose to leave, or the browser crashed, the work is gone. Save with **Ctrl+S** (Chromium browsers) or **File ▸ Download project (.zip)** often. See [Projects and Saving](Projects-and-Saving#unsaved-changes).
 
 ### Save and Open folder are greyed out
 Your browser does not support saving to folders (Firefox, Safari and phone browsers). Use **Download project (.zip)** and **Import project (.zip)…** instead, or switch to Chrome, Edge, Brave or Opera.
@@ -11,8 +11,8 @@ Your browser does not support saving to folders (Firefox, Safari and phone brows
 ### Opening a project fails with a list of problems
 Something in the folder is invalid: a JSON file with a syntax error, a value out of range, an unknown field, or a reference to something missing (a map that does not exist, an actor whose class is gone). The message names the file and field. Fix it in a text editor and open the folder again. See [Project File Format](Project-File-Format).
 
-### New project / Import replaced my project
-Both replace the open project with no confirmation, and undo history is cleared. Nothing is recoverable unless you saved or downloaded first.
+### New project / Open folder / Import replaced my project
+These replace the open project. When you have unsaved changes the editor asks first (**Discard unsaved changes?**); if you chose **Discard changes**, undo history is cleared and the old project cannot be recovered unless you saved or downloaded it first.
 
 ### The editor says an edit was "refused"
 That is validation working, and nothing was changed. The message tells you what to fix: "Cell (99, 0) is outside the 6x4 map", "Map 2 is still the destination of event 1 on map 1", "Actor 1 references missing class 99".

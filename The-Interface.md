@@ -25,15 +25,15 @@ RPG Studio has two layouts. On a **desktop or large tablet** (wider than 900 px)
 
 ## The menu bar
 
-The project name appears at the right. A **•** after it means you have unsaved changes; the folder name follows once the project has been saved to one.
+The project name appears at the right. A **•** after it means you have unsaved changes (project edits or asset changes; see [Projects and Saving](Projects-and-Saving#unsaved-changes)); the folder name follows once the project has been saved to one.
 
 ### File
 
 | Item | What it does |
 | --- | --- |
-| **New project** | Replaces the open project with a fresh starter project. **It does not ask first**, so save or download your work beforehand. |
-| **Open folder…** | Loads a project from a folder on your computer (Chromium browsers only). |
-| **Import project (.zip)…** | Loads a project from a zip made by **Download project**. Replaces the open project without asking. |
+| **New project** | Replaces the open project with a fresh starter project. Asks first if you have unsaved changes. |
+| **Open folder…** | Loads a project from a folder on your computer (Chromium browsers only). Asks first if you have unsaved changes. |
+| **Import project (.zip)…** | Loads a project from a zip made by **Download project**. Replaces the open project; asks first if you have unsaved changes. |
 | **Save** (Ctrl+S) | Writes changes to the project's folder. If the project has no folder yet, asks you to pick one. Chromium browsers only. |
 | **Save to another folder…** | Saves a copy into a different folder and continues working there. |
 | **Download project (.zip)** | Downloads everything (data, art and sound) as one zip. Works in every browser; a good backup. |

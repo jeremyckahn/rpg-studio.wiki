@@ -1,6 +1,6 @@
 # Projects and Saving
 
-> **Important:** the editor keeps your project **in memory** until you save it. There is **no autosave**, and closing or reloading the tab does **not** warn you about unsaved changes. Save early and often.
+> **Important:** the editor keeps your project **in memory** until you save it. There is **no autosave**. The browser asks before you close or reload the tab with unsaved changes, and the editor asks before replacing an unsaved project, but save early and often anyway.
 
 A **project** is everything that makes up your game: its settings, database, maps and art and sound files. A project is just a folder of plain files; see [Project File Format](Project-File-Format).
 
@@ -29,7 +29,28 @@ A **project** is everything that makes up your game: its settings, database, map
 
 ### Starting over
 
-**File ▸ New project** creates a starter project with one 20×15 grass map, a hero, a class, a potion and a skill. It replaces what is open **immediately**, with no confirmation.
+**File ▸ New project** creates a starter project with one 20×15 grass map, a hero, a class, a potion and a skill. It replaces the open project. If you have unsaved changes the editor asks first (see below).
+
+## Unsaved changes
+
+A **•** after the project name in the menu bar means there is work that is not saved yet. (On a phone the name does not fit, so the dot appears on the **File** button instead.) It counts:
+
+- edits to the project (painting, resizing, layers, database rows, events, the start position), and
+- changes to assets: adding or replacing a file, and saving a sprite from the Sprite Editor.
+
+Undoing back to the last saved state clears the dot, since nothing differs from what is saved. **Download project (.zip)** is a backup, not a save: the dot stays until you use **Save**.
+
+The editor protects unsaved work in two ways:
+
+1. **Leaving the page.** If you close or reload the tab, or navigate away, with unsaved changes, the browser shows its own "Leave site?" prompt. Cancel it to stay and save. (The wording is the browser's; web pages cannot change it.)
+2. **Replacing the project.** **New project**, **Open folder…** and **Import project (.zip)…** replace the open project. When there are unsaved changes, a **Discard unsaved changes?** box appears _before_ anything happens, with:
+   - **Cancel**: nothing changes.
+   - **Discard changes**: carry on and lose them.
+   - **Save, then continue** (browsers that can save to folders): saves first, and carries on only if the save went through. If you cancel the folder picker, nothing is replaced.
+
+   In other browsers the box reminds you to download a zip first. When nothing is unsaved, these commands act at once.
+
+A project that has been replaced cannot be recovered, and nothing is autosaved, so the prompts only help if you answer them carefully.
 
 ## Browser support
 

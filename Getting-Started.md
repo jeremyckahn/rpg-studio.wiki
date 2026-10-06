@@ -63,7 +63,7 @@ Export the game from **File ▸ Export game (.zip)**, unzip it, and serve the fo
 
 ## 7. Save your work
 
-Use **File ▸ Save** (Ctrl+S) to write the project into a folder on your computer, or **File ▸ Download project (.zip)** as a backup. **The editor does not autosave**, and there is no warning if you close the tab with unsaved changes.
+Use **File ▸ Save** (Ctrl+S) to write the project into a folder on your computer, or **File ▸ Download project (.zip)** as a backup. **The editor does not autosave.** A **•** next to the project name shows unsaved changes, and the browser asks before you close the tab with unsaved work. See [Projects and Saving](Projects-and-Saving#unsaved-changes).
 
 ## Where next
 
