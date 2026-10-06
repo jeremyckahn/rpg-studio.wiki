@@ -21,4 +21,4 @@
 - [Troubleshooting and FAQ](Troubleshooting-and-FAQ)
 - [Current Limitations](Current-Limitations)
 
-[Open the app](https://rpg-studio-nine.vercel.app)
+[Open the app](https://rpg-studio.com)

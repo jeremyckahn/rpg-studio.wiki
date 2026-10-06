@@ -4,7 +4,7 @@ This walkthrough takes you from an empty editor to a small game you can walk aro
 
 ## 1. Open the editor
 
-Go to <https://rpg-studio-nine.vercel.app>. The editor opens with a new project called **My Game**: one 20×15 grass map, a hero, and a few starter database entries. Nothing is saved yet; see [Projects and Saving](Projects-and-Saving).
+Go to <https://rpg-studio.com>. The editor opens with a new project called **My Game**: one 20×15 grass map, a hero, and a few starter database entries. Nothing is saved yet; see [Projects and Saving](Projects-and-Saving).
 
 **Recommended browser:** a Chromium-based browser (Chrome, Edge, Brave, Opera) gives you the best experience because it can save straight into a folder on your computer. Firefox and Safari work too, but save through zip downloads instead. See [Projects and Saving](Projects-and-Saving#browser-support).
 

@@ -1,1 +1,1 @@
-RPG Studio is open source · [App](https://rpg-studio-nine.vercel.app) · [Source](https://github.com/jeremyckahn/rpg-studio) · [Report an issue](https://github.com/jeremyckahn/rpg-studio/issues) · This wiki documents the app as it is today; see [Current Limitations](Current-Limitations).
+RPG Studio is open source · [App](https://rpg-studio.com) · [Source](https://github.com/jeremyckahn/rpg-studio) · [Report an issue](https://github.com/jeremyckahn/rpg-studio/issues) · This wiki documents the app as it is today; see [Current Limitations](Current-Limitations).

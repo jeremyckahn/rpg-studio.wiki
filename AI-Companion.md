@@ -45,10 +45,10 @@ This listens on `ws://localhost:8080`.
 ### 2. Connect the editor
 
 - **Running the editor from source** (`pnpm dev`, which serves `http://localhost:5173`): nothing more to configure.
-- **Using the hosted editor** at <https://rpg-studio-nine.vercel.app>: tell the bridge to trust it. Stop the bridge and start it with:
+- **Using the hosted editor** at <https://rpg-studio.com>: tell the bridge to trust it. Stop the bridge and start it with:
 
   ```bash
-  pnpm dev:companion --allow-origin https://rpg-studio-nine.vercel.app
+  pnpm dev:companion --allow-origin https://rpg-studio.com
   ```
 
   Options go straight after the command (do not add a `--` separator, which makes pnpm ignore them). `--allow-origin` can be repeated, and `--port <n>` changes the port (then use `ws://localhost:<n>` in the editor).
