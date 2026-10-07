@@ -13,11 +13,11 @@ A **project** is everything that makes up your game: its settings, database, map
 
 ### Saving to a folder
 
-1. **File ▸ Save** (Ctrl+S). The first time, the browser asks you to choose a folder and to allow access.
-2. After that, **Save** writes only the files that changed. If nothing changed it says "Already saved".
+1. **File ▸ Save** (Ctrl+S). The first time, the browser asks you to choose a folder and to allow access, and everything is written: the project files and every asset, including the starter tileset.
+2. After that, **Save** writes only the files that changed (and removes the files of maps or assets you deleted). If nothing changed it says "Already saved".
 3. The project name in the menu bar loses its **•** and shows the folder's name.
 
-**Save to another folder…** makes a copy somewhere else and switches to it.
+**Save to another folder…** writes a complete copy somewhere else, even if nothing has changed, and switches to it.
 
 ### Opening a project
 

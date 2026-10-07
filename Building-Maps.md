@@ -72,7 +72,7 @@ In the **Properties** panel:
 
 ## Game start
 
-Under **Game start**: **Start map**, **Start X**, **Start Y** (in tiles, counting from 0 at the top-left) and the **Project name**. Changing the start map resets the position to 0, 0, so set X and Y afterwards. The start cell must be inside the map.
+Under **Game start**: **Start map**, **Start X**, **Start Y** (in tiles, counting from 0 at the top-left) and the **Project name**. Changing the start map resets the position to 0, 0, so set X and Y afterwards. The start cell must be inside the map: if you type a position outside it, a warning says so and the field goes back to the old value.
 
 ## Tips
 

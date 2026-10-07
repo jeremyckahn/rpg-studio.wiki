@@ -17,7 +17,7 @@ The number in each tab's label is how many rows it has. Every row has a numeric 
 ## Editing
 
 - **Add actor / class / item / skill / enemy** appends a new row with sensible defaults (the button's label follows the open tab).
-- Click a cell to edit it; press Enter or click away to apply. **Delete selected** removes the rows ticked in the checkbox column.
+- Click a cell to edit it; press Enter or click away to apply. **Delete selected** removes the rows ticked in the checkbox column; the checkbox in the header ticks every row.
 - Cells with structured values (stats, effects, learnings, drops, sprite) show **JSON**. Edit the JSON text directly.
 - Every change is **validated against the schema before it is applied**. If a value is out of range, the wrong type, or breaks a reference, a red message explains why and the edit is rejected, leaving the data as it was. Typical messages: _"Actor 1 references missing class 99"_, a stat above its limit, a name that is empty.
 - Database edits are undoable (Ctrl+Z).
